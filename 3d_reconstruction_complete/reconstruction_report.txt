@@ -1,0 +1,39 @@
+============================================================
+3D重建报告
+============================================================
+
+图像文件夹: Cat_RGB
+图像数量: 60
+处理图像: im_0001.JPG, im_0002.JPG, im_0003.JPG, im_0004.JPG, im_0005.JPG...
+
+特征点提取: 总共 68859 个特征点
+重建的相机: 60 个
+生成的3D点: 12119 个
+
+相机内参:
+  [960.0, 0.0, 400.0]
+  [0.0, 960.0, 300.0]
+  [0.0, 0.0, 1.0]
+
+点云统计:
+  坐标范围: X[-3.397, 4.927]
+            Y[-1.965, 5.000]
+            Z[-1.078, 0.935]
+
+生成的文件:
+  - reconstructed.ply
+  - quick_view.ply
+  - matches_4_5.jpg
+  - config.json
+  - matches_10_11.jpg
+  - reconstruction_report.txt
+  - features_image_1.jpg
+  - features_image_3.jpg
+  - features_image_2.jpg
+  - evaluation_metrics.json
+  - reconstruction_visualization.png
+
+使用说明:
+  1. 用MeshLab打开 reconstructed.ply 查看3D模型
+  2. 在MeshLab中: Render -> Point Size 调整点大小
+  3. 按 'P' 键确保显示点模式
